@@ -4,7 +4,8 @@
 }
 
 window#waybar {
-    background-color: rgb(56, 56, 56);
+    background-color: #FFC160;
+    border-bottom: 3px solid #7C4228;
 
     color: #ffffff;
     transition-property: background-color;
@@ -44,9 +45,10 @@ button:hover {
 }
 /*WORKSPACE*/
 #workspaces button {
-    padding: 0 8px;
-    transition: 0.4s ease-in-out;
-    color: #ffffff;
+    padding: 0 6px;
+    margin: 3 5 6 5;
+    transition: 0.2s ease-in-out;
+    color: #7C4228;
 }
 
 #workspaces button:hover {
@@ -55,10 +57,13 @@ button:hover {
 
 #workspaces button.focused {
     background-color: #e4e4e4;
+
     
 }
 #workspaces button.active {
-    background-color: #000000;
+    background-color: #506165;
+    color: #FFC160;
+    
 }
 
 #workspaces button.urgent {
