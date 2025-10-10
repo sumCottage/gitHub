@@ -4,8 +4,9 @@
 }
 
 window#waybar {
-    background-color: #FFC160;
-    border-bottom: 3px solid #7C4228;
+    background-color: #292c3c;
+    padding-top: 20px;
+    
 
     color: #ffffff;
     transition-property: background-color;
@@ -45,10 +46,17 @@ button:hover {
 }
 /*WORKSPACE*/
 #workspaces button {
-    padding: 0 6px;
-    margin: 3 5 6 5;
+    
     transition: 0.2s ease-in-out;
     color: #7C4228;
+    padding: 5px;
+    padding-top: 3px;
+   
+}
+#workspaces{
+    background-color: #11111b;
+    border-radius: 8px;
+    padding: 0px;
 }
 
 #workspaces button:hover {
@@ -61,8 +69,8 @@ button:hover {
     
 }
 #workspaces button.active {
-    background-color: #506165;
-    color: #FFC160;
+    background-color: #EA5B6F;
+    color: #131b20;
     
 }
 
@@ -70,38 +78,15 @@ button:hover {
     background-color: #eb4d4b;
 }
 
-#mode {
-    background-color: #64727D;
-    box-shadow: inset 0 -3px #ffffff;
-}
 
+/* CLOCK*/
 #clock {
-    background-color: transparent;
-}
-#battery,
-#cpu,
-#memory,
-#disk,
-#temperature,
-#backlight,
-#network,
-#pulseaudio,
-#wireplumber,
-#custom-media,
-#tray,
-#mode,
-#idle_inhibitor,
-#scratchpad,
-#power-profiles-daemon,
-#mpd {
-    padding: 0 10px;
-    color: #ffffff;
+    background-color: #77BEF0;
+    margin: 3 1 6 1;
 }
 
-#window,
-#workspaces {
-    margin: 0 4px;
-}
+
+
 
 /* If workspaces is the leftmost module, omit left margin */
 .modules-left > widget:first-child > #workspaces {
@@ -115,15 +100,7 @@ button:hover {
 
 
 
-#battery {
-    background-color: #ffffff;
-    color: #000000;
-}
 
-#battery.charging, #battery.plugged {
-    color: #ffffff;
-    background-color: #26A65B;
-}
 
 @keyframes blink {
     to {
@@ -192,7 +169,7 @@ label:focus {
 }
 
 #pulseaudio {
-    background-color: #f1c40f;
+    background-color: #FF894F;
     color: #000000;
 }
 
@@ -245,81 +222,4 @@ label:focus {
     background-color: #eb4d4b;
 }
 
-#idle_inhibitor {
-    background-color: #2d3436;
-}
 
-#idle_inhibitor.activated {
-    background-color: #ecf0f1;
-    color: #2d3436;
-}
-
-#mpd {
-    background-color: #66cc99;
-    color: #2a5c45;
-}
-
-#mpd.disconnected {
-    background-color: #f53c3c;
-}
-
-#mpd.stopped {
-    background-color: #90b1b1;
-}
-
-#mpd.paused {
-    background-color: #51a37a;
-}
-
-#language {
-    background: #00b093;
-    color: #740864;
-    padding: 0 5px;
-    margin: 0 5px;
-    min-width: 16px;
-}
-
-#keyboard-state {
-    background: #97e1ad;
-    color: #000000;
-    padding: 0 0px;
-    margin: 0 5px;
-    min-width: 16px;
-}
-
-#keyboard-state > label {
-    padding: 0 5px;
-}
-
-#keyboard-state > label.locked {
-    background: rgba(0, 0, 0, 0.2);
-}
-
-#scratchpad {
-    background: rgba(0, 0, 0, 0.2);
-}
-
-#scratchpad.empty {
-	background-color: transparent;
-}
-
-#privacy {
-    padding: 0;
-}
-
-#privacy-item {
-    padding: 0 5px;
-    color: white;
-}
-
-#privacy-item.screenshare {
-    background-color: #cf5700;
-}
-
-#privacy-item.audio-in {
-    background-color: #1ca000;
-}
-
-#privacy-item.audio-out {
-    background-color: #0069d4;
-}
